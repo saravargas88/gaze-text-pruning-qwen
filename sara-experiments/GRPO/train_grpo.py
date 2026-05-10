@@ -1,9 +1,8 @@
 """
 train_grpo.py — GRPO fine-tuning for egocentric VQA reasoning.
-
 Qwen2-VL-2B-Instruct + LoRA (LM attention only, vision encoder frozen).
 Reward: 1.0 correct answer, 0.0 otherwise.
-No KL penalty (clean GRPO for short training runs).
+
 
 Install deps first:
     pip install peft
@@ -11,7 +10,6 @@ Install deps first:
 Run from sara-experiments/:
     python train_grpo.py
 
-Expected time on A100: ~1.5 hours (150 samples × 2 epochs, G=4, 4 frames).
 """
 
 import argparse
